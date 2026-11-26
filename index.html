@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<!--
+  SUSHMIETA RAMAKRISHNAN – PORTFOLIO
+  ------------------------------------------------------------
+  This file = the CONTENT (text, pictures, links).
+  style.css = how it LOOKS (colours, fonts, sizes, animations).
+  script.js = how it MOVES (singing, galleries, settings).
+  Search for "EDIT:" in this file to find the things you will want to change.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sushmieta Ramakrishnan · Communication Designer &amp; Illustrator</title>
+  <meta name="description" content="Portfolio of Sushmieta Ramakrishnan, communication designer, illustrator and storyteller.">
+
+  <!-- Fonts (Bricolage Grotesque for headings, Inter for text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Reusable paisley shape (used by the <use href="#p"> tags below) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="p" viewBox="0 0 100 120">
+      <path d="M52 4C88 24 98 74 58 104C28 124 2 96 18 68C30 46 58 52 52 72C49 84 36 82 38 72Z" fill="currentColor"/>
+      <path d="M52 24C74 40 78 70 56 88" fill="none" stroke="#fff6d6" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+      <circle cx="40" cy="92" r="6" fill="#fff6d6"/>
+    </symbol>
+  </svg>
+
+  <div id="bar"></div>   <!-- scroll progress line -->
+  <div id="cur"></div>   <!-- soft cursor follower (laptop only) -->
+
+  <!-- ============ 1. MENU ============ -->
+  <header>
+    <a class="disp" href="#top">Sushmieta</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ 2. HERO (first screen) ============ -->
+    <section class="hero">
+      <svg class="pais" style="--r:-20deg;left:3%;top:19%;width:76px;color:var(--teal)"><use href="#p"/></svg>
+      <svg class="pais" style="--r:30deg;left:44%;bottom:5%;width:58px;color:var(--orange);animation-delay:-2s"><use href="#p"/></svg>
+      <svg class="pais" style="--r:160deg;right:3%;top:16%;width:88px;color:var(--pink);animation-delay:-4s"><use href="#p"/></svg>
+
+      <div class="wrap">
+        <div>
+          <h1 id="hi" aria-label="Hello, I’m Sushmieta">Hello, I’m Sushmieta</h1>   <!-- EDIT: headline -->
+          <p class="sub">A communication designer who tells stories through illustration.</p>
+
+          <!-- EDIT: your three contact buttons -->
+          <div class="chips">
+            <a class="chip pri" href="https://www.instagram.com/thepetrichor_project/" target="_blank" rel="noopener">@thepetrichor_project</a>
+            <a class="chip" href="https://www.linkedin.com/search/results/people/?keywords=Sushmieta%20Ramakrishnan" target="_blank" rel="noopener">Sushmieta Ramakrishnan</a>
+            <a class="chip" href="mailto:sushmieta3@gmail.com">sushmieta3@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- Sai: tap her to play the song. The mouth, ripples and notes are animated in style.css / script.js -->
+        <div class="stage" data-d="14">
+          <div class="mandala"></div>
+          <div class="blob"></div>
+          <div class="blob g"></div>
+          <div class="girl" id="girl" role="button" tabindex="0" aria-label="Play or pause the song Alaipayuthey">
+            <img src="images/sai.webp" alt="Illustration of Sai singing into a microphone, from the book Sai Finds Her Tālam" width="400" height="490">
+            <i class="mouth">
+              <svg viewBox="0 0 30 18">
+                <path d="M2 4Q15-1 28 4Q26 17 15 17Q4 17 2 4Z" fill="#3a0f0c" stroke="#2a0a07" stroke-width="1.4"/>
+                <ellipse cx="15" cy="14" rx="7" ry="3" fill="#d6455f"/>
+                <rect x="12" y="3" width="5.5" height="3.6" rx="1" fill="#fff6d6"/>
+              </svg>
+            </i>
+          </div>
+          <i class="ring"></i>
+          <i class="ring" style="animation-delay:.8s"></i>
+          <i class="ring" style="animation-delay:1.6s"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Moving band of words. EDIT: the words (kept twice so the loop is seamless) -->
+    <div class="band" aria-hidden="true">
+      <div class="disp">
+        <span>Illustration ✺ Storytelling ✺ Carnatic music ✺ Zines ✺ Treks ✺ Food ✺ Photography ✺</span>
+        <span>Illustration ✺ Storytelling ✺ Carnatic music ✺ Zines ✺ Treks ✺ Food ✺ Photography ✺</span>
+      </div>
+    </div>
+
+    <!-- ============ 3. ABOUT ME ============ -->
+    <section id="about" class="about">
+      <svg class="pais" style="--r:200deg;right:6%;top:8%;width:84px;color:var(--teal)"><use href="#p"/></svg>
+      <svg class="pais" style="--r:-30deg;left:4%;bottom:6%;width:64px;color:var(--pink);animation-delay:-3s"><use href="#p"/></svg>
+
+      <div class="wrap">
+        <div class="pic rv" data-d="10">
+          <div class="mandala s" style="inset:-6% -16%"></div>
+          <div class="blob"></div>
+          <img src="images/sushmieta.jpg" alt="Portrait of Sushmieta smiling in a white kasavu saree">
+        </div>
+
+        <div>
+          <h2 class="rv">About me</h2>
+          <!-- EDIT: your about text -->
+          <p class="rv" style="--d:.1s">I’m a communication designer who is self-driven and loves storytelling, and I enjoy every minute of the process and the journey.</p>
+          <p class="rv" style="--d:.2s">Away from the screen I’m a Carnatic vocalist, an artist and a photographer, and I collect zines, food, treks and cultures wherever I travel.</p>
+          <div class="tags rv" style="--d:.3s">
+            <span style="--t:-3deg">Carnatic vocalist</span>
+            <span style="--t:2deg">Artist</span>
+            <span style="--t:-1deg">Zine lover</span>
+            <span style="--t:3deg">Foodie</span>
+            <span style="--t:-2deg">Travel &amp; treks</span>
+            <span style="--t:2deg">Culture</span>
+            <span style="--t:-3deg">Storyteller</span>
+            <span style="--t:1deg">Photographer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="edge" aria-hidden="true"></div>   <!-- patterned border strip -->
+
+    <!-- ============ 4. ME AS A… ============ -->
+    <!--
+      Each row opens a gallery (Photographer, Illustrator) or, once you add a link
+      in script.js (WORK_PAGES), opens that page instead.
+      EDIT: to add a photo, copy one <button class="th"> line, change the 3 things:
+        1) src="images/your-file.jpg"   2) the caption in data-cap   3) the alt text
+      Then put the picture file inside the images folder.
+    -->
+    <section id="work" class="me">
+      <div class="wrap">
+        <h2 class="rv">Me as a…</h2>
+        <ul>
+
+          <li class="rv">
+            <a href="#" data-k="designer"><span class="disp">Designer</span><small>Communication and visual design</small>
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20h28M22 8l12 12-12 12"/></svg></a>
+          </li>
+
+          <li class="rv">
+            <a href="#" data-k="artist"><span class="disp">Artist</span><small>Sketches and monochrome work</small>
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20h28M22 8l12 12-12 12"/></svg></a>
+          </li>
+
+          <li class="rv">
+            <a href="#" data-k="photographer" aria-expanded="false" aria-controls="g-photographer"><span class="disp">Photographer</span><small>Travel, treks and culture</small>
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20h28M22 8l12 12-12 12"/></svg></a>
+            <div class="gal" id="g-photographer"><div><div class="grid">
+              <button class="th" style="--c:var(--pink);--t:-2deg"   data-cap="Hibiscus after the rain"><img src="images/photo1.jpg" alt="Hibiscus after the rain" loading="lazy"></button>
+              <button class="th" style="--c:var(--teal);--t:2deg"    data-cap="Golden hour, ground level"><img src="images/photo2.jpg" alt="Golden hour, ground level" loading="lazy"></button>
+              <button class="th" style="--c:var(--orange);--t:-1.5deg" data-cap="Sunset bloom"><img src="images/photo3.jpg" alt="Sunset bloom" loading="lazy"></button>
+              <button class="th" style="--c:var(--green);--t:1.5deg"  data-cap="Carved wood in the sun"><img src="images/photo4.jpg" alt="Carved wood in the sun" loading="lazy"></button>
+            </div></div></div>
+          </li>
+
+          <li class="rv">
+            <a href="#" data-k="illustrator" aria-expanded="false" aria-controls="g-illustrator"><span class="disp">Illustrator</span><small>Stories, characters and books</small>
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20h28M22 8l12 12-12 12"/></svg></a>
+            <div class="gal" id="g-illustrator"><div><div class="grid">
+              <button class="th" style="--c:var(--teal);--t:-2deg" data-cap="Sai Finds Her Tālam, the cover"><img src="images/book-cover.jpg" alt="Cover of Sai Finds Her Tālam" loading="lazy"></button>
+              <button class="th" style="--c:var(--pink);--t:2deg"  data-cap="Sai Finds Her Tālam, inside spread"><img src="images/book-spread.jpg" alt="Inside spread of Sai Finds Her Tālam" loading="lazy"></button>
+            </div></div></div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 5. CONTACT ============ -->
+    <div class="toran" aria-hidden="true"></div>   <!-- marigold garland -->
+    <section id="contact" class="contact">
+      <div class="mandala s" style="inset:auto;left:-120px;bottom:-140px;width:360px;height:360px;opacity:.35"></div>
+      <div class="mandala" style="inset:auto;right:-120px;top:-60px;width:320px;height:320px;opacity:.35"></div>
+      <div class="wrap">
+        <h2 class="rv">Let’s tell a story together</h2>
+        <div style="font-size: 50;"><a class="mail rv disp" href="mailto:sushmieta3@gmail.com">sushmieta3@gmail.com</a></div><br>
+        <!-- The Instagram link below opens the Instagram app on a phone -->
+        <a class="chip" href="https://instagram.com/_u/thepetrichor_project" target="_blank" rel="noopener">Instagram</a>
+        <a class="chip" href="https://www.linkedin.com/search/results/people/?keywords=Sushmieta%20Ramakrishnan" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="edge" aria-hidden="true"></div>
+  <footer>© 2026 Sushmieta Ramakrishnan</footer>
+
+  <!-- Small pop-up message and full-screen picture viewer (controlled by script.js) -->
+  <div id="toast" role="status"></div>
+  <div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="x" aria-label="Close">×</button>
+    <button class="pv" aria-label="Previous">‹</button>
+    <img alt=""><p></p>
+    <button class="nx" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
